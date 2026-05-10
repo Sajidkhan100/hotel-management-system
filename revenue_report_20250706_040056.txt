@@ -1,0 +1,11 @@
+==================================================
+                 Revenue Report
+                  ==================================================
+
+From: DD/MM/YYYY To: DD/MM/YYYY
+
+Booking ID	Customer	Room No	Room Type	Check-in	Check-out	Days	Subtotal	Tax	Total
+----------------------------------------------------------------------------------------------------
+								Total:	Rs.0.00
+
+Total Revenue: Rs.0.00
